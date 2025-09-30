@@ -1,0 +1,178 @@
+<!DOCTYPE html> <!-- Declara o tipo do documento como HTML5 -->
+<html lang="pt-br"> <!-- Define o idioma principal como português do Brasil -->
+
+<head>
+  <meta charset="UTF-8"> <!-- Define a codificação de caracteres como UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividade: adapta o layout ao tamanho da tela -->
+  <title>Sobre Mim</title> <!-- Título da aba do navegador -->
+
+  <style>
+    /* Estilização geral da página */
+    body {
+      margin: 0; /* Remove margem padrão */
+      font-family: Arial, sans-serif; /* Define a fonte */
+      background-color: #1500a3; /* Fundo azul escuro */
+      color: white; /* Cor do texto */
+    }
+
+    /* Container principal que alinha a imagem e o texto lado a lado */
+    .container {
+      display: flex; /* Flexbox para alinhar elementos lado a lado */
+      align-items: center; /* Alinha verticalmente ao centro */
+      justify-content: center; /* Alinha horizontalmente ao centro */
+      gap: 50px; /* Espaço entre imagem e texto */
+      padding: 50px; /* Espaço interno do container */
+    }
+
+    /* Estiliza o círculo da imagem do Zé Felipe */
+    .circle {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%; /* Faz a imagem ficar redonda */
+      overflow: hidden; /* Esconde o que ultrapassa o círculo */
+      border: 6px solid white; /* Borda branca */
+      flex-shrink: 0; /* Evita que o círculo encolha em telas pequenas */
+    }
+
+    .circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* A imagem cobre toda a área sem distorcer */
+    }
+
+    /* Texto ao lado da imagem */
+    .texto {
+      max-width: 600px; /* Limita a largura do texto */
+    }
+
+    .texto h2 {
+      color: orange; /* Cor do título */
+      margin-bottom: 20px;
+    }
+
+    .texto p {
+      font-size: 16px;
+      line-height: 1.6; /* Espaçamento entre linhas */
+      text-align: justify; /* Justifica o texto */
+    }
+
+    .texto a {
+      color: #63a4ff; /* Cor dos links */
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .texto a:hover {
+      text-decoration: underline; /* Sublinha o link ao passar o mouse */
+    }
+
+    /* Título das músicas */
+    h1 {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 2.5rem;
+    }
+
+    /* Container flexível das músicas */
+    .musicas-container {
+      display: flex; /* Layout em linha */
+      gap: 30px; /* Espaço entre os cards */
+      margin: 50px 0;
+      flex-wrap: wrap; /* Permite que quebre linha em telas menores */
+      justify-content: center; /* Centraliza horizontalmente */
+    }
+
+    /* Estilização de cada card de música */
+    .musica-card {
+      background-color: #3e0f50; /* Fundo roxo escuro */
+      border-radius: 15px; /* Cantos arredondados */
+      padding: 20px;
+      width: 160px; /* Largura fixa */
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); /* Sombra discreta */
+      transition: all 0.3s ease; /* Suaviza animações */
+    }
+
+    .musica-card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      transition: transform 0.3s ease; /* Suaviza o efeito de zoom */
+    }
+
+    .musica-card p {
+      margin: 0;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+
+    /* Efeito hover no card da música */
+    .musica-card:hover {
+      transform: translateY(-5px); /* Move levemente para cima */
+      box-shadow: 0 8px 20px rgba(255, 255, 255, 0.1); /* Aumenta a sombra */
+      border: 2px solid #8a60ff; /* Adiciona uma borda roxa clara */
+      background-color: #4e1a66; /* Altera a cor de fundo */
+    }
+
+    .musica-card:hover img {
+      transform: scale(1.02); /* Aplica leve zoom na imagem */
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Container com imagem e texto sobre Zé Felipe -->
+  <div class="container">
+    <!-- Imagem do Zé Felipe em formato circular -->
+    <div class="circle">
+      <img src="https://web.portalsucesso.com.br/wp-content/uploads/2024/02/z%C3%A9-felipe-13-fev24.png" alt="Zé Felipe">
+    </div>
+
+    <!-- Texto biográfico -->
+    <div class="texto">
+      <h2>SOBRE</h2>
+      <p>
+        Tendo seu contato com a música desde criança, por conta do pai 
+        <a href="#">Leonardo</a> e do tio <a href="#">Leandro</a>, que formavam a dupla 
+        <a href="#">Leandro & Leonardo</a>, em 2009, aprendeu com seu pai os primeiros acordes no violão 
+        e em seguida se apresentou em público pela primeira vez, em uma festa na casa de amigos. 
+        Em 2014, assinou contrato com a gravadora <a href="#">Sony Music</a> e em setembro se lançou como cantor 
+        no programa televisivo <a href="#">Domingão do Faustão</a>.
+      </p>
+    </div>
+  </div>
+
+  <!-- Título das músicas -->
+  <h1>Músicas do Zé Felipe</h1>
+
+  <!-- Cards das músicas -->
+  <div class="musicas-container">
+    <div class="musica-card">
+      <img src="bandido.jpg" alt="Bandido"> <!-- Imagem da música -->
+      <p>Bandido</p> <!-- Nome da música -->
+    </div>
+
+    <div class="musica-card">
+      <img src="malvada.jpg" alt="Malvada">
+      <p>Malvada</p>
+    </div>
+
+    <div class="musica-card">
+      <img src="senta-danada.jpg" alt="Senta Danada">
+      <p>Senta Danada</p>
+    </div>
+
+    <div class="musica-card">
+      <img src="toma-toma.jpg" alt="Toma Toma Vapo Vapo">
+      <p>Toma Toma Vapo Vapo</p>
+    </div>
+
+    <div class="musica-card">
+      <img src="vacilao.jpg" alt="Vacilão">
+      <p>Vacilão</p>
+    </div>
+  </div>
+
+</body>
+</html>

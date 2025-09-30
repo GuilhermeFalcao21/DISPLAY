@@ -1,0 +1,22 @@
+#sobre {
+    background-color: aquamarine;
+    height: 500px;
+    box-sizing: border-box;
+}
+
+#sobre-mim{
+    background-color: blueviolet;
+    display: inline-block;
+    width: 800px;
+    height: 300px;
+
+}
+#foto-perfil{
+    display: inline-block;
+    height: 500px;
+
+}
+img {
+    width: 200px;
+    display: inline-block;
+}
